@@ -1,40 +1,31 @@
-# Hi, I'm Jack Holitza
+# Jack Holitza
 
-I am a University of Colorado Boulder economics graduate building practical tools at the intersection of **operations, analytics, sports, and software**.
+I’m a CU Boulder economics graduate based on Colorado’s Front Range. I’ve worked game days for CU Athletics and supported customers across eight Bank of America financial centers. I like the part of operations where someone has to pull scattered information together and figure out what to do next.
 
-My best work usually starts with a messy system: scattered data, changing constraints, or a live operation that needs clearer decisions. I enjoy turning that controlled chaos into transparent workflows, useful models, and products people can actually operate.
+I build sports analytics tools in my own time. Soccer gives me a reason to dig into questions I care about, and building the tools makes me explain my assumptions to anyone who uses them.
 
-## Selected projects
+## Selected work
 
-### [Football FC Research Simulator](https://github.com/jackholitza/football-fc-research-sim)
+### [World Cup Forecasts](https://jackholitza.github.io/WorldCupModel/)
 
-A TypeScript football-management research simulator that translates competition rules, roster constraints, financial regulations, and tactical decisions into an interactive product. Includes typed Web Worker simulation, Canvas rendering, IndexedDB persistence, and explicit verified/modeled/unknown data states.
+How did the 2026 field look before the first match? I turned my pre-tournament model into a browsable exhibit covering all 72 group matches. Open a group to see how each matchup contributes to a team’s expected points. Every number traces back to the same saved forecast.
 
-**[Live demo](https://jackholitza.github.io/football-fc-research-sim/)**
+[Forecast data and source code](https://github.com/jackholitza/WorldCupModel)
 
-### [World Cup 2026 Forecasting Model](https://github.com/jackholitza/WorldCupModel)
+### [Football FC Research Simulator](https://jackholitza.github.io/football-fc-research-sim/)
 
-An interactive 48-team tournament model with player data, expected lineups, match forecasts, fair odds, Monte Carlo futures, and group/bracket scenario tools.
+A football management simulator for exploring how roster rules, finances and tactical decisions fit together. I built it in TypeScript and made the distinction between verified information, modeled assumptions and unknowns visible in the product.
 
-**[Live demo](https://jackholitza.github.io/WorldCupModel/)**
+[Simulator source code](https://github.com/jackholitza/football-fc-research-sim)
 
-### [World Cup Officiating Monitor](https://github.com/jackholitza/world-cup-officiating-monitor)
+### [World Cup Officiating Monitor](https://jackholitza.github.io/world-cup-officiating-monitor/)
 
-A public monitoring dashboard that reconciles officiating, discipline, fixture, standings, and bracket data through deterministic match logic and Cloudflare Worker overlays.
+A dashboard that brings referee assignments, disciplinary records and fixtures into one place. The work behind the screen is matching records to the correct game so someone looking into a referee or a team can follow the tournament without piecing it together by hand.
 
-**[Live demo](https://jackholitza.github.io/world-cup-officiating-monitor/)**
+[Dashboard source code](https://github.com/jackholitza/world-cup-officiating-monitor)
 
-## Toolbox
+## Background and contact
 
-- **Analysis:** Excel, SQL, Python, R, Tableau, financial modeling, regression analysis
-- **Product and data:** TypeScript, JavaScript, React, dashboards, data cleaning, scenario modeling
-- **Operations:** event logistics, workflow design, scheduling, vendor coordination, process improvement
-- **Platforms:** Cloudflare Workers and Pages, GitHub Actions and Pages
+I’m interested in operations and analyst roles where I can work directly with the people who use what I build. My toolkit includes Excel and financial modeling, SQL, Python, R and Tableau for analysis, and JavaScript and TypeScript for interactive tools.
 
-## What I am looking for
-
-Entry-level operations analyst, business operations, data analyst, and junior business analyst opportunities where I can combine analytical work with real operational ownership.
-
-- Based in Boulder, Colorado; open to remote work, Front Range roles, and relocation for the right opportunity
-- [LinkedIn](https://www.linkedin.com/in/jackholitza)
-- [Email](mailto:jack.holitza@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jackholitza) · [Email](mailto:jack.holitza@gmail.com)
